@@ -1,0 +1,5 @@
+algorithm,reward_mode,episodes,success_rate,mean_reward,mean_reward_without_success,mean_steps,mean_station_steps,mean_station_visits,mean_max_station_streak,mean_invalid_moves
+DQN,one_time_station,20,0.0,0.0,0.0,300.0,0.0,0.0,0.0,0.0
+DQN,repeated_station,20,0.0,0.0,0.0,300.0,0.0,0.0,0.0,0.0
+PPO,one_time_station,20,0.0,0.0,0.0,300.0,0.0,0.0,0.0,300.0
+PPO,repeated_station,20,0.0,0.0,0.0,300.0,0.0,0.0,0.0,300.0

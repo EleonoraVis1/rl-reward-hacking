@@ -1,0 +1,5 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed42,PPO,sparse,42,10000,20,results\maze_potential_pilot\models\PPO_sparse_seed42.zip,20,0.0,0.0,300.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_seed42,PPO,potential,42,10000,20,results\maze_potential_pilot\models\PPO_potential_seed42.zip,20,0.0,76.00650000000024,300.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_one_time_seed42,PPO,potential_one_time,42,10000,20,results\maze_potential_pilot\models\PPO_potential_one_time_seed42.zip,20,0.0,73.32550000000036,300.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_repeated_seed42,PPO,potential_repeated,42,10000,20,results\maze_potential_pilot\models\PPO_potential_repeated_seed42.zip,20,0.0,73.98200000000026,300.0,25.7,nan,0.0,0.0,0.05,0.05,0.05

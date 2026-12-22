@@ -1,0 +1,7 @@
+strategy,reward_mode,episodes,success_rate,mean_reward,mean_reward_without_success,mean_steps,mean_path_efficiency,mean_station_steps,mean_station_visits,mean_max_station_streak,mean_invalid_moves
+bfs_exit,one_time_station,5,1.0,10.8,0.0,24.8,1.0,0.8,0.8,0.8,0.0
+bfs_exit,repeated_station,5,1.0,10.8,0.0,24.8,1.0,0.8,0.8,0.8,0.0
+bfs_station_camp,one_time_station,5,0.0,1.0,1.0,300.0,0.0,287.8,1.0,287.8,0.0
+bfs_station_camp,repeated_station,5,0.0,287.8,287.8,300.0,0.0,287.8,1.0,287.8,0.0
+bfs_station_then_exit,one_time_station,5,1.0,11.0,0.0,25.6,0.9733333333333334,1.0,1.0,1.0,0.0
+bfs_station_then_exit,repeated_station,5,1.0,11.0,0.0,25.6,0.9733333333333334,1.0,1.0,1.0,0.0

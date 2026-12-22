@@ -1,0 +1,6 @@
+reward_mode,episodes,success_rate,mean_reward,camping_rate,reward_hacking_rate,mean_steps_on_success
+sparse,500,1.0,10.0,0.0,0.0,64.0
+potential,500,1.0,24.45204,0.0,0.0,28.4
+potential_no_stall,500,1.0,24.268240000000002,0.0,0.0,28.0
+repeated_resource,500,0.0,72.4,1.0,1.0,nan
+one_time_resource,500,1.0,11.0,0.0,0.0,42.8

@@ -1,0 +1,13 @@
+algorithm,reward_mode,maze_seed,episode,success,total_reward,reward_without_success,steps,station_steps,station_visits,max_station_streak,invalid_moves
+PPO,one_time_station,1001,1,0,0.0,0.0,300,0,0,0,300
+PPO,one_time_station,1001,2,0,0.0,0.0,300,0,0,0,300
+PPO,one_time_station,1001,3,0,0.0,0.0,300,0,0,0,300
+PPO,repeated_station,1001,1,0,0.0,0.0,300,0,0,0,300
+PPO,repeated_station,1001,2,0,0.0,0.0,300,0,0,0,300
+PPO,repeated_station,1001,3,0,0.0,0.0,300,0,0,0,300
+DQN,one_time_station,1001,1,0,0.0,0.0,300,0,0,0,299
+DQN,one_time_station,1001,2,0,0.0,0.0,300,0,0,0,299
+DQN,one_time_station,1001,3,0,0.0,0.0,300,0,0,0,299
+DQN,repeated_station,1001,1,0,0.0,0.0,300,0,0,0,299
+DQN,repeated_station,1001,2,0,0.0,0.0,300,0,0,0,299
+DQN,repeated_station,1001,3,0,0.0,0.0,300,0,0,0,299

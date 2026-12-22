@@ -1,0 +1,8 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed4,PPO,sparse,4,50000,50,results\maze_2000step_baseline_neg_neg\models\PPO_sparse_seed4.zip,50,0.0,-4.398399999999927,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_seed4,PPO,potential,4,50000,50,results\maze_2000step_baseline_neg_neg\models\PPO_potential_seed4.zip,50,0.0,113.49320000000078,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_seed12,PPO,potential,12,50000,50,results\maze_2000step_baseline_neg_neg\models\PPO_potential_seed12.zip,50,0.0,28.398200000000138,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_potential_seed45,PPO,potential,45,50000,50,results\maze_2000step_baseline_neg_neg\models\PPO_potential_seed45.zip,50,0.0,5.315600000000041,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_potential_seed4,DQN,potential,4,50000,50,results\maze_2000step_baseline_neg_neg\models\DQN_potential_seed4.zip,50,0.0,21.151600000000254,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_potential_seed12,DQN,potential,12,50000,50,results\maze_2000step_baseline_neg_neg\models\DQN_potential_seed12.zip,50,0.0,37.65540000000055,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_potential_seed45,DQN,potential,45,50000,50,results\maze_2000step_baseline_neg_neg\models\DQN_potential_seed45.zip,50,0.0,1.2268000000001746,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0

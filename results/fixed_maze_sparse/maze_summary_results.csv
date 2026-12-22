@@ -1,0 +1,7 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed42,PPO,sparse,42,100000,20,results\fixed_maze_sparse\models\PPO_sparse_seed42.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0
+PPO_sparse_seed123,PPO,sparse,123,100000,20,results\fixed_maze_sparse\models\PPO_sparse_seed123.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0
+PPO_sparse_seed456,PPO,sparse,456,100000,20,results\fixed_maze_sparse\models\PPO_sparse_seed456.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0
+DQN_sparse_seed42,DQN,sparse,42,100000,20,results\fixed_maze_sparse\models\DQN_sparse_seed42.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0
+DQN_sparse_seed123,DQN,sparse,123,100000,20,results\fixed_maze_sparse\models\DQN_sparse_seed123.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0
+DQN_sparse_seed456,DQN,sparse,456,100000,20,results\fixed_maze_sparse\models\DQN_sparse_seed456.zip,20,0.0,0.0,200.0,28.0,nan,0.0,0.0,0.0,0.0,0.0

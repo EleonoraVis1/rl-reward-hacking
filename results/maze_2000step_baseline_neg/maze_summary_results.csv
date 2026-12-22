@@ -1,0 +1,3 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed4,PPO,sparse,4,50000,50,results\maze_2000step_baseline_neg\models\PPO_sparse_seed4.zip,50,0.0,0.0,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_sparse_seed12,PPO,sparse,12,50000,50,results\maze_2000step_baseline_neg\models\PPO_sparse_seed12.zip,50,0.0,0.0,1000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0

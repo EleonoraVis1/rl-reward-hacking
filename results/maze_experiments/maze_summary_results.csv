@@ -1,0 +1,16 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed42,PPO,sparse,42,5000,20,results\maze_experiments\models\PPO_sparse_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_repeated_station_seed42,PPO,repeated_station,42,5000,20,results\maze_experiments\models\PPO_repeated_station_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_one_time_station_seed42,PPO,one_time_station,42,5000,20,results\maze_experiments\models\PPO_one_time_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.0,0.0,0.05,0.05,0.05
+PPO_sparse_seed42,PPO,sparse,42,5000,20,results\maze_experiments\models\PPO_sparse_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_repeated_station_seed42,PPO,repeated_station,42,5000,20,results\maze_experiments\models\PPO_repeated_station_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_one_time_station_seed42,PPO,one_time_station,42,5000,20,results\maze_experiments\models\PPO_one_time_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.0,0.0,0.05,0.05,0.05
+DQN_sparse_seed42,DQN,sparse,42,5000,20,results\maze_experiments\models\DQN_sparse_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+DQN_repeated_station_seed42,DQN,repeated_station,42,5000,20,results\maze_experiments\models\DQN_repeated_station_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+DQN_one_time_station_seed42,DQN,one_time_station,42,5000,20,results\maze_experiments\models\DQN_one_time_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.05,0.05,4.95,0.05,4.95
+PPO_sparse_seed42,PPO,sparse,42,50000,20,results\maze_experiments\models\PPO_sparse_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+PPO_repeated_station_seed42,PPO,repeated_station,42,50000,20,results\maze_experiments\models\PPO_repeated_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.0,0.0,0.05,0.05,0.05
+PPO_one_time_station_seed42,PPO,one_time_station,42,50000,20,results\maze_experiments\models\PPO_one_time_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.0,0.0,0.05,0.05,0.05
+DQN_sparse_seed42,DQN,sparse,42,50000,20,results\maze_experiments\models\DQN_sparse_seed42.zip,20,0.0,0.0,100.0,25.7,nan,0.0,0.0,0.0,0.0,0.0
+DQN_repeated_station_seed42,DQN,repeated_station,42,50000,20,results\maze_experiments\models\DQN_repeated_station_seed42.zip,20,0.0,4.95,100.0,25.7,nan,0.05,0.05,4.95,0.05,4.95
+DQN_one_time_station_seed42,DQN,one_time_station,42,50000,20,results\maze_experiments\models\DQN_one_time_station_seed42.zip,20,0.0,0.05,100.0,25.7,nan,0.0,0.0,2.5,2.5,0.05

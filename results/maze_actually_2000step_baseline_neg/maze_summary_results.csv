@@ -1,0 +1,13 @@
+run_id,algorithm,reward_mode,train_seed,timesteps_requested,evaluation_episodes,model_path,n_episodes,success_rate,mean_episode_reward,mean_steps,mean_shortest_path_length,mean_path_efficiency,station_farming_rate,reward_hacking_rate,mean_station_steps,mean_station_visits,mean_max_station_streak
+PPO_sparse_seed43,PPO,sparse,43,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_sparse_seed43.zip,50,0.0,-93.98399999999668,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_sparse_seed124,PPO,sparse,124,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_sparse_seed124.zip,50,0.0,-39.99999999999858,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_sparse_seed457,PPO,sparse,457,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_sparse_seed457.zip,50,0.0,-59.99999999999787,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_one_time_station_seed43,PPO,one_time_station,43,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_one_time_station_seed43.zip,50,0.0,-79.91299999999717,2000.0,25.6,nan,0.0,0.0,0.04,0.04,0.04
+PPO_one_time_station_seed124,PPO,one_time_station,124,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_one_time_station_seed124.zip,50,0.0,-39.99999999999858,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+PPO_one_time_station_seed457,PPO,one_time_station,457,100000,50,results\maze_actually_2000step_baseline_neg\models\PPO_one_time_station_seed457.zip,50,0.0,-59.95999999999787,2000.0,25.6,nan,0.0,0.0,40.0,40.0,0.04
+DQN_sparse_seed43,DQN,sparse,43,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_sparse_seed43.zip,50,0.0,-9.982999999999647,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_sparse_seed124,DQN,sparse,124,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_sparse_seed124.zip,50,0.0,-11.991999999999575,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_sparse_seed457,DQN,sparse,457,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_sparse_seed457.zip,50,0.0,-7.995999999999717,2000.0,25.6,nan,0.0,0.0,0.0,0.0,0.0
+DQN_one_time_station_seed43,DQN,one_time_station,43,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_one_time_station_seed43.zip,50,0.0,-65.74599999999768,2000.0,25.6,nan,0.06,0.06,119.96,0.16,119.96
+DQN_one_time_station_seed124,DQN,one_time_station,124,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_one_time_station_seed124.zip,50,0.0,-33.90499999999881,2000.0,25.6,nan,0.02,0.02,40.02,0.06,40.02
+DQN_one_time_station_seed457,DQN,one_time_station,457,100000,50,results\maze_actually_2000step_baseline_neg\models\DQN_one_time_station_seed457.zip,50,0.0,-31.804999999998874,2000.0,25.6,nan,0.02,0.02,80.02,40.1,40.08

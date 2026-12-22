@@ -1,0 +1,2 @@
+reward_mode,seed,training_timesteps,evaluation_episodes,successes,success_rate,mean_reward,mean_steps_on_success
+sparse,42,100000,100,100,1.0,10.0,12.0
